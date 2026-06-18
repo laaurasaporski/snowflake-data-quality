@@ -6,7 +6,7 @@ Análise de qualidade de dados utilizando **Snowflake** e **CoCo (Cortex Code)**
 
 ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![CoCo](https://img.shields.io/badge/CoCo-AI%20Agent-blueviolet)
+
 
 ## Estrutura
 
